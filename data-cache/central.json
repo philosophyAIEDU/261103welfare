@@ -2,7 +2,7 @@
  "WLF00000026": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "127497",
+   "inqNum": "127641",
    "intrsThemaArray": "생활지원,일자리,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인자립기반과",
@@ -18,7 +18,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000026",
@@ -120,7 +120,7 @@
  "WLF00003213": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "98625",
+   "inqNum": "98662",
    "intrsThemaArray": "신체건강,임신·출산",
    "jurMnofNm": "질병관리청",
    "jurOrgNm": "예방접종관리과",
@@ -135,7 +135,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003213",
@@ -225,7 +225,7 @@
  "WLF00001138": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "313094",
+   "inqNum": "313499",
    "intrsThemaArray": "생활지원,일자리",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "자활정책과",
@@ -241,7 +241,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001138",
@@ -335,7 +335,7 @@
  "WLF00005440": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "194452",
+   "inqNum": "194688",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "광역교통경제과",
@@ -351,7 +351,7 @@
    "svcfrstRegTs": "20240430",
    "trgterIndvdlArray": "다문화·탈북민,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005440",
@@ -423,7 +423,7 @@
  "WLF00001101": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "18465",
+   "inqNum": "18510",
    "intrsThemaArray": "주거,안전·위기",
    "jurMnofNm": "성평등가족부",
    "jurOrgNm": "친밀관계폭력방지과",
@@ -439,7 +439,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001101",
@@ -513,7 +513,7 @@
  "WLF00003271": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "58374",
+   "inqNum": "58423",
    "intrsThemaArray": "주거,서민금융",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주택기금과",
@@ -529,7 +529,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "다자녀"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003271",
@@ -615,7 +615,7 @@
  "WLF00005567": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "1698893",
+   "inqNum": "1699952",
    "intrsThemaArray": "정신건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "자살예방정책과",
@@ -630,7 +630,7 @@
    "srvPvsnNm": "전자바우처(바우처)",
    "svcfrstRegTs": "20240626"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005567",
@@ -753,7 +753,7 @@
  "WLF00006196": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "525221",
+   "inqNum": "526059",
    "intrsThemaArray": "일자리,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "자활정책과",
@@ -769,7 +769,7 @@
    "svcfrstRegTs": "20251127",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006196",
@@ -848,7 +848,7 @@
  "WLF00005442": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "260434",
+   "inqNum": "260669",
    "intrsThemaArray": "안전·위기,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "사회서비스사업과",
@@ -863,7 +863,7 @@
    "srvPvsnNm": "전자바우처(바우처)",
    "svcfrstRegTs": "20240521"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005442",
@@ -952,7 +952,7 @@
  "WLF00001164": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "2188876",
+   "inqNum": "2191856",
    "intrsThemaArray": "생활지원,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "기초연금과",
@@ -968,7 +968,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001164",
@@ -1086,7 +1086,7 @@
  "WLF00001155": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "455882",
+   "inqNum": "456730",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인지원과",
@@ -1102,7 +1102,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001155",
@@ -1195,7 +1195,7 @@
  "WLF00003265": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "282201",
+   "inqNum": "282547",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인자립기반과",
@@ -1211,7 +1211,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003265",
@@ -1302,7 +1302,7 @@
  "WLF00003249": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5578760",
+   "inqNum": "5579207",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인자립기반과",
@@ -1318,7 +1318,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003249",
@@ -1407,7 +1407,7 @@
  "WLF00003191": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "298122",
+   "inqNum": "298421",
    "intrsThemaArray": "생활지원,안전·위기,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인정책과",
@@ -1423,7 +1423,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003191",
@@ -1500,7 +1500,7 @@
  "WLF00000072": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "4333736",
+   "inqNum": "4336739",
    "intrsThemaArray": "생활지원,주거,에너지",
    "jurMnofNm": "기후에너지환경부",
    "jurOrgNm": "기후적응과",
@@ -1516,7 +1516,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000072",
@@ -1616,7 +1616,7 @@
  "WLF00004638": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "67626",
+   "inqNum": "68102",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "산업통상부",
    "jurOrgNm": "가스산업과",
@@ -1632,7 +1632,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "다자녀,보훈대상자,장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004638",
@@ -1750,7 +1750,7 @@
  "WLF00003234": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "6488",
+   "inqNum": "6526",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "사회적기업과",
@@ -1765,7 +1765,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003234",
@@ -1860,7 +1860,7 @@
  "WLF00006224": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "12185",
+   "inqNum": "12222",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "기후에너지환경부",
    "jurOrgNm": "수도기획과",
@@ -1876,7 +1876,7 @@
    "svcfrstRegTs": "20260316",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006224",
@@ -1948,7 +1948,7 @@
  "WLF00004649": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "191206",
+   "inqNum": "191327",
    "intrsThemaArray": "주거",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주거복지지원과",
@@ -1964,7 +1964,7 @@
    "svcfrstRegTs": "20210904",
    "trgterIndvdlArray": "저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004649",
@@ -2098,7 +2098,7 @@
  "WLF00004663": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "76208",
+   "inqNum": "76268",
    "intrsThemaArray": "주거",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주거복지지원과",
@@ -2114,7 +2114,7 @@
    "svcfrstRegTs": "20220603",
    "trgterIndvdlArray": "다문화·탈북민,다자녀,보훈대상자,장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004663",
@@ -2436,7 +2436,7 @@
  "WLF00000057": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "27138",
+   "inqNum": "27195",
    "intrsThemaArray": "주거",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주택공급정책과",
@@ -2451,7 +2451,7 @@
    "srvPvsnNm": "현물지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000057",
@@ -2559,7 +2559,7 @@
  "WLF00001108": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "22278",
+   "inqNum": "22309",
    "intrsThemaArray": "생활지원,서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "금융정책과",
@@ -2574,7 +2574,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001108",
@@ -2658,7 +2658,7 @@
  "WLF00001079": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "73606",
+   "inqNum": "73660",
    "intrsThemaArray": "주거,서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "금융정책과",
@@ -2673,7 +2673,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001079",
@@ -2751,7 +2751,7 @@
  "WLF00001111": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "15524",
+   "inqNum": "15550",
    "intrsThemaArray": "문화·여가",
    "jurMnofNm": "문화체육관광부",
    "jurOrgNm": "지역문화정책과",
@@ -2766,7 +2766,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001111",
@@ -2833,7 +2833,7 @@
  "WLF00000098": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "22500",
+   "inqNum": "22525",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지서비스과",
@@ -2849,7 +2849,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000098",
@@ -2983,7 +2983,7 @@
  "WLF00000815": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7008",
+   "inqNum": "7022",
    "intrsThemaArray": "주거",
    "jurMnofNm": "통일부",
    "jurOrgNm": "교육기획과",
@@ -2999,7 +2999,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "다문화·탈북민"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000815",
@@ -3096,7 +3096,7 @@
  "WLF00000050": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "11345",
+   "inqNum": "11379",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "보상정책과",
@@ -3112,7 +3112,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000050",
@@ -3197,7 +3197,7 @@
  "WLF00001066": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "12130",
+   "inqNum": "12162",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "보상정책과",
@@ -3213,7 +3213,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001066",
@@ -3298,7 +3298,7 @@
  "WLF00001122": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "14760",
+   "inqNum": "14789",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지정책과",
@@ -3314,7 +3314,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001122",
@@ -3393,7 +3393,7 @@
  "WLF00001176": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "237648",
+   "inqNum": "237857",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "질병정책과",
@@ -3408,7 +3408,7 @@
    "srvPvsnNm": "현물지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001176",
@@ -3513,7 +3513,7 @@
  "WLF00000065": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "12816",
+   "inqNum": "12839",
    "intrsThemaArray": "생활지원,법률",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인서비스과",
@@ -3529,7 +3529,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000065",
@@ -3543,7 +3543,7 @@
    "wlfareInfoOutlCn": "의사결정능력 부족으로 어려움을 겪고 있는 성인 발달장애인에게 공공후견서비스를 제공하여 자립생활을 지원합니다.",
    "sprtCycNm": "년",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "노년, 청소년, 청년, 중장년",
+   "lifeArray": "노년, 청소년, 중장년, 청년",
    "trgterIndvdlArray": "장애인",
    "intrsThemaArray": "생활지원, 법률",
    "applmetList": [
@@ -3648,12 +3648,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00005026": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8664",
+   "inqNum": "8677",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "해양수산부",
    "jurOrgNm": "소득복지과",
@@ -3668,7 +3668,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20230316"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005026",
@@ -3752,12 +3752,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003205": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "13852",
+   "inqNum": "13882",
    "intrsThemaArray": "일자리,교육",
    "jurMnofNm": "중소벤처기업부",
    "jurOrgNm": "창업생태계과",
@@ -3772,7 +3772,7 @@
    "srvPvsnNm": "시설입소",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003205",
@@ -3786,7 +3786,7 @@
    "wlfareInfoOutlCn": "경력, 네트워크, 전문성을 보유한 중장년 (예비)창업자의 기술창업 활성화를 위해 창업교육과 창업거점 등을 지원합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "시설입소",
-   "lifeArray": "노년, 중장년",
+   "lifeArray": "중장년, 노년",
    "intrsThemaArray": "교육, 일자리",
    "applmetList": [
     {
@@ -3845,12 +3845,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000069": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7996",
+   "inqNum": "8013",
    "intrsThemaArray": "신체건강,생활지원,보호·돌봄",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지서비스과",
@@ -3866,7 +3866,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000069",
@@ -3966,12 +3966,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003230": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5612",
+   "inqNum": "5629",
    "intrsThemaArray": "생활지원,주거",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인정책과",
@@ -3987,7 +3987,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003230",
@@ -4003,7 +4003,7 @@
    "srvPvsnNm": "기타, 현금지급, 시설입소",
    "lifeArray": "노년",
    "trgterIndvdlArray": "저소득, 장애인",
-   "intrsThemaArray": "주거, 생활지원",
+   "intrsThemaArray": "생활지원, 주거",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -4100,12 +4100,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004637": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "81500",
+   "inqNum": "81610",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "방송통신위원회",
    "jurOrgNm": "방송정책기획과",
@@ -4121,7 +4121,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자,장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004637",
@@ -4136,7 +4136,7 @@
    "sprtCycNm": "월",
    "srvPvsnNm": "감면",
    "lifeArray": "노년, 청소년, 청년, 중장년",
-   "trgterIndvdlArray": "장애인, 저소득, 보훈대상자",
+   "trgterIndvdlArray": "저소득, 장애인, 보훈대상자",
    "intrsThemaArray": "서민금융",
    "applmetList": [
     {
@@ -4196,12 +4196,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003243": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "16746",
+   "inqNum": "16763",
    "intrsThemaArray": "생활지원,보호·돌봄",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지서비스과",
@@ -4217,7 +4217,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003243",
@@ -4230,7 +4230,7 @@
    "rprsCtadr": "1577-0606",
    "wlfareInfoOutlCn": "장기요양이 필요한 국가유공자 등이 보훈요양원을 이용할 시, 본인부담금의 일부를 지원함으로써 경제적인 부담을 덜고 안락한 노후생활을 할 수 있도록 보장합니다.",
    "sprtCycNm": "월",
-   "srvPvsnNm": "감면, 시설입소",
+   "srvPvsnNm": "시설입소, 감면",
    "lifeArray": "노년",
    "trgterIndvdlArray": "보훈대상자",
    "intrsThemaArray": "생활지원, 보호·돌봄",
@@ -4405,12 +4405,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001170": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "19391",
+   "inqNum": "19413",
    "intrsThemaArray": "신체건강,보호·돌봄",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지서비스과",
@@ -4426,7 +4426,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001170",
@@ -4534,12 +4534,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003189": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "13436",
+   "inqNum": "13465",
    "intrsThemaArray": "일자리,교육",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인자립기반과",
@@ -4555,7 +4555,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003189",
@@ -4569,7 +4569,7 @@
    "wlfareInfoOutlCn": "사각지대 없는 촘촘한 직업재활서비스 제공을 통해 중증장애인의 자립기반을 마련하고 사회참여 증진을 도모합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "중장년, 노년, 청소년, 청년",
+   "lifeArray": "노년, 중장년, 청소년, 청년",
    "trgterIndvdlArray": "장애인",
    "intrsThemaArray": "교육, 일자리",
    "applmetList": [
@@ -4636,12 +4636,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000025": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "91071",
+   "inqNum": "91211",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인자립기반과",
@@ -4657,7 +4657,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000025",
@@ -4671,7 +4671,7 @@
    "wlfareInfoOutlCn": "18세 이상 미취업 장애인에게 공공형 일자리를 제공하여 사회참여 확대와 소득보장을 도모합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "청년, 중장년, 노년",
+   "lifeArray": "중장년, 청년, 노년",
    "trgterIndvdlArray": "장애인",
    "intrsThemaArray": "일자리",
    "applmetList": [
@@ -4736,12 +4736,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004660": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "40853",
+   "inqNum": "40894",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "고령사회인력정책과",
@@ -4756,7 +4756,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20220329"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004660",
@@ -4829,12 +4829,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004639": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "124026",
+   "inqNum": "124911",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "기후에너지환경부",
    "jurOrgNm": "전력시장과",
@@ -4850,7 +4850,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자,장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004639",
@@ -4860,7 +4860,7 @@
    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
    "alwServCn": "주거용 전력에 대해 전기요금 할인을 지원합니다.\n장애인, 유공자, 기초생활수급자 : 해당월 전기요금 : 월 8,000원 한도\n차상위 : 해당월 전기요금 : 월 2,000원 한도\n사회복지시설 : 해당월 전기요금에서 일반용 20%, 주택용 21.6% 할인\n※ 심야전력(갑) : 기초생활수급자 31.4%, 차상위계층 29.7%, 사회복지시설 31.4%\n※ 심야전력(을) : 기초생활수급자 20%, 차상위계층 20%, 사회복지시설 20%\n대가족 : 300kWh 초과 600kWh 이하 사용량 누진1단계 하향 적용(월 12,000원 한도)\n3자녀 : 해당월 전기요금의 20% 할인(월 12,000원 한도)\n생명유지장치 : 300kWh 초과 600kWh 이하 사용량 누진1단계 하향 적용",
    "crtrYr": "2026",
-   "rprsCtadr": "129",
+   "rprsCtadr": "123",
    "wlfareInfoOutlCn": "기초생활수급자, 차상위계층, 기초연금수급자, 장애인, 국가유공자의 전기요금 부담을 경감하고자 요금감면을 지원합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
@@ -4933,12 +4933,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000099": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "43458",
+   "inqNum": "43505",
    "intrsThemaArray": "신체건강,정신건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애인정책과",
@@ -4954,7 +4954,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000099",
@@ -4970,7 +4970,7 @@
    "srvPvsnNm": "현금지급",
    "lifeArray": "노년, 중장년, 청년",
    "trgterIndvdlArray": "장애인, 저소득",
-   "intrsThemaArray": "신체건강, 정신건강",
+   "intrsThemaArray": "정신건강, 신체건강",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -5028,12 +5028,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006217": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5156",
+   "inqNum": "5180",
    "jurMnofNm": "법무부",
    "jurOrgNm": "보호정책과",
    "lifeArray": "청소년,청년,중장년,노년",
@@ -5047,7 +5047,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20260316"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006217",
@@ -5107,12 +5107,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000027": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8289",
+   "inqNum": "8306",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "장애예방운전지원과",
    "lifeArray": "청소년,청년,중장년,노년",
@@ -5127,7 +5127,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000027",
@@ -5141,7 +5141,7 @@
    "wlfareInfoOutlCn": "중증장애인의 운전면허 취득에 필요한 실기(기능 및 도로주행) 교육과  면허증을 소지한 중도장애인의 운전 적응을 위한 순회교육을 실시하여 장애인의 이동권을 증진하고 사회참여를 확대합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "프로그램/서비스(서비스)",
-   "lifeArray": "중장년, 청년, 청소년, 노년",
+   "lifeArray": "청년, 중장년, 청소년, 노년",
    "trgterIndvdlArray": "장애인",
    "applmetList": [
     {
@@ -5188,12 +5188,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000031": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "19325",
+   "inqNum": "19351",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "인구정책총괄과",
@@ -5208,7 +5208,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000031",
@@ -5222,7 +5222,7 @@
    "wlfareInfoOutlCn": "국민의 체계적 노후준비와 건강한 노후생활을 위해 재무·건강·여가·대인관계 등 분야별 종합적인 정보와 서비스를 제공합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "프로그램/서비스(서비스)",
-   "lifeArray": "노년, 청년, 중장년",
+   "lifeArray": "노년, 중장년, 청년",
    "intrsThemaArray": "생활지원",
    "applmetList": [
     {
@@ -5292,12 +5292,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003215": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5372",
+   "inqNum": "5416",
    "intrsThemaArray": "신체건강,생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "질병정책과",
@@ -5312,7 +5312,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003215",
@@ -5395,12 +5395,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001184": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "81623",
+   "inqNum": "81770",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "질병정책과",
@@ -5416,7 +5416,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001184",
@@ -5430,7 +5430,7 @@
    "wlfareInfoOutlCn": "저소득층 암환자에게 의료비를 지원하여 경제적 부담을 완화하고, 의료이용 장벽을 낮춰 암 환자의 치료 접근성을 향상시키기 위해서 지원하고 있습니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "아동, 영유아, 노년, 중장년, 청소년, 청년",
+   "lifeArray": "영유아, 아동, 노년, 중장년, 청소년, 청년",
    "trgterIndvdlArray": "저소득",
    "intrsThemaArray": "신체건강",
    "applmetList": [
@@ -5516,12 +5516,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003252": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "9276",
+   "inqNum": "9287",
    "intrsThemaArray": "안전·위기,보호·돌봄,법률",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인정책과",
@@ -5536,7 +5536,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스),시설입소",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003252",
@@ -5597,12 +5597,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006226": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "17351",
+   "inqNum": "17502",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "기후에너지환경부",
    "jurOrgNm": "열산업혁신과",
@@ -5618,7 +5618,7 @@
    "svcfrstRegTs": "20260316",
    "trgterIndvdlArray": "장애인,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006226",
@@ -5680,12 +5680,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006225": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5341",
+   "inqNum": "5368",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "기후에너지환경부",
    "jurOrgNm": "열산업혁신과",
@@ -5700,7 +5700,7 @@
    "srvPvsnNm": "감면",
    "svcfrstRegTs": "20260316"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006225",
@@ -5756,12 +5756,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000033": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "15624",
+   "inqNum": "15648",
    "intrsThemaArray": "신체건강,정신건강,생활지원,일자리,문화·여가,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인지원과",
@@ -5776,7 +5776,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000033",
@@ -5791,7 +5791,7 @@
    "sprtCycNm": "년",
    "srvPvsnNm": "현금지급",
    "lifeArray": "노년",
-   "intrsThemaArray": "문화·여가, 생활지원, 정신건강, 일자리, 신체건강, 보호·돌봄",
+   "intrsThemaArray": "문화·여가, 일자리, 생활지원, 정신건강, 신체건강, 보호·돌봄",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -5837,12 +5837,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001093": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "131744",
+   "inqNum": "131882",
    "intrsThemaArray": "생활지원,안전·위기",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인정책과",
@@ -5858,7 +5858,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001093",
@@ -5959,12 +5959,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001169": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "128569",
+   "inqNum": "128649",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "기초의료보장과",
@@ -5980,7 +5980,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001169",
@@ -6081,12 +6081,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000062": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "59844",
+   "inqNum": "59916",
    "intrsThemaArray": "주거",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주거복지지원과",
@@ -6102,7 +6102,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "다자녀,장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000062",
@@ -6116,7 +6116,7 @@
    "wlfareInfoOutlCn": "도심 내 기초생활수급자 등 저소득층이 현 생활권에서 거주할 수 있도록 공공주택사업자가 다가구 등 기존주택 등을 매입하여 개·보수 또는 리모델링하여 저렴하게 공급하여 주거안정 을 도모합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "현물지급",
-   "lifeArray": "노년, 청년, 중장년",
+   "lifeArray": "노년, 중장년, 청년",
    "trgterIndvdlArray": "저소득, 한부모·조손, 장애인, 다자녀",
    "intrsThemaArray": "주거",
    "applmetList": [
@@ -6191,12 +6191,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00005446": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8164",
+   "inqNum": "8183",
    "intrsThemaArray": "생활지원,안전·위기",
    "jurMnofNm": "해양수산부",
    "jurOrgNm": "소득복지과",
@@ -6212,7 +6212,7 @@
    "svcfrstRegTs": "20240521",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005446",
@@ -6288,12 +6288,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003240": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "176042",
+   "inqNum": "176126",
    "intrsThemaArray": "교육",
    "jurMnofNm": "교육부",
    "jurOrgNm": "평생학습정책과",
@@ -6309,7 +6309,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003240",
@@ -6323,7 +6323,7 @@
    "wlfareInfoOutlCn": "사회적 취약계층(저소득층, 장애인)을 대상으로 바우처를 제공하여 실질적인 평생교육 기회를 제공합니다.",
    "sprtCycNm": "년",
    "srvPvsnNm": "전자바우처(바우처)",
-   "lifeArray": "청년, 노년, 중장년",
+   "lifeArray": "청년, 중장년, 노년",
    "trgterIndvdlArray": "저소득, 한부모·조손",
    "intrsThemaArray": "교육",
    "applmetList": [
@@ -6398,12 +6398,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003196": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "6210",
+   "inqNum": "6230",
    "intrsThemaArray": "생활지원,서민금융",
    "jurMnofNm": "해양수산부",
    "jurOrgNm": "연안해운과",
@@ -6418,7 +6418,7 @@
    "srvPvsnNm": "감면",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003196",
@@ -6432,7 +6432,7 @@
    "wlfareInfoOutlCn": "교통 여건이 열악한 도서 지역 주민의 교통비 부담을 덜어 주고자 내항 여객선 운임을 지원하여 정주여건 개선을 도모합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "감면",
-   "lifeArray": "청년, 중장년, 노년",
+   "lifeArray": "청년, 노년, 중장년",
    "intrsThemaArray": "생활지원, 서민금융",
    "applmetList": [
     {
@@ -6512,12 +6512,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003280": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "17985",
+   "inqNum": "18001",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "건강정책과",
@@ -6532,7 +6532,7 @@
    "srvPvsnNm": "현물지급,프로그램/서비스(서비스)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003280",
@@ -6606,12 +6606,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003281": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "35354",
+   "inqNum": "35394",
    "intrsThemaArray": "일자리,교육",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "생활안정과",
@@ -6627,7 +6627,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003281",
@@ -6641,7 +6641,7 @@
    "wlfareInfoOutlCn": "취업지원대상자의 취업경쟁력 향상을 통한 취업촉진을 위하여 취업능력개발비용을 지원합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "노년, 중장년, 청년",
+   "lifeArray": "중장년, 노년, 청년",
    "trgterIndvdlArray": "보훈대상자",
    "intrsThemaArray": "교육, 일자리",
    "applmetList": [
@@ -6689,12 +6689,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001096": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8523",
+   "inqNum": "8548",
    "intrsThemaArray": "교육,서민금융",
    "jurMnofNm": "농림축산식품부",
    "jurOrgNm": "농촌사회서비스과",
@@ -6709,7 +6709,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001096",
@@ -6723,7 +6723,7 @@
    "wlfareInfoOutlCn": "농어촌출신 대학생에게 등록금 전액을 무이자로 대출해줌으로써 농어업인 자녀에게 균등한 교육기회를 제공합니다.",
    "sprtCycNm": "분기",
    "srvPvsnNm": "현금대여(융자)",
-   "lifeArray": "중장년, 노년, 청년",
+   "lifeArray": "노년, 중장년, 청년",
    "intrsThemaArray": "교육, 서민금융",
    "applmetList": [
     {
@@ -6770,12 +6770,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000103": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "27742",
+   "inqNum": "27783",
    "intrsThemaArray": "신체건강,생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "요양보험제도과",
@@ -6790,7 +6790,7 @@
    "srvPvsnNm": "현물지급,기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000103",
@@ -6868,12 +6868,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000058": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "14713",
+   "inqNum": "14735",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "중소벤처기업부",
    "jurOrgNm": "소상공인경영안정정책과",
@@ -6888,7 +6888,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000058",
@@ -6902,7 +6902,7 @@
    "wlfareInfoOutlCn": "국가경제의 균형발전을 도모하기 위하여 소상공인의 창업 및 경영 개선 활동을 지원합니다.",
    "sprtCycNm": "1회성",
    "srvPvsnNm": "현금대여(융자)",
-   "lifeArray": "노년, 청년, 중장년",
+   "lifeArray": "노년, 중장년, 청년",
    "intrsThemaArray": "서민금융",
    "applmetList": [
     {
@@ -7038,12 +7038,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001177": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "60778",
+   "inqNum": "60856",
    "intrsThemaArray": "신체건강,생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "요양보험제도과",
@@ -7058,7 +7058,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001177",
@@ -7137,12 +7137,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000812": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8994",
+   "inqNum": "9014",
    "intrsThemaArray": "생활지원,교육",
    "jurMnofNm": "농림축산식품부",
    "jurOrgNm": "농촌사회서비스과",
@@ -7157,7 +7157,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000812",
@@ -7224,12 +7224,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004647": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "36800",
+   "inqNum": "36847",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "연금급여팀",
@@ -7244,7 +7244,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210904"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004647",
@@ -7316,12 +7316,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003241": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "27795",
+   "inqNum": "27822",
    "intrsThemaArray": "생활지원,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "연금급여팀",
@@ -7336,7 +7336,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003241",
@@ -7402,12 +7402,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001181": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "12123",
+   "inqNum": "12141",
    "intrsThemaArray": "생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인정책과",
@@ -7422,7 +7422,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001181",
@@ -7478,12 +7478,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004651": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "35644",
+   "inqNum": "35664",
    "intrsThemaArray": "일자리,교육",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "장애인고용과",
@@ -7499,7 +7499,7 @@
    "svcfrstRegTs": "20210904",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004651",
@@ -7602,12 +7602,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001115": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "69788",
+   "inqNum": "69874",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인건강과",
@@ -7623,7 +7623,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001115",
@@ -7717,12 +7717,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001179": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "74701",
+   "inqNum": "74785",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인건강과",
@@ -7738,7 +7738,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001179",
@@ -7752,7 +7752,7 @@
    "wlfareInfoOutlCn": "무릎관절수술 지원을 통해 노인 건강을 보장하고 의료비 부담을 경감합니다.",
    "sprtCycNm": "1회성",
    "srvPvsnNm": "현물지급",
-   "lifeArray": "중장년, 노년",
+   "lifeArray": "노년, 중장년",
    "trgterIndvdlArray": "한부모·조손, 저소득",
    "intrsThemaArray": "신체건강",
    "applmetList": [
@@ -7818,12 +7818,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003173": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "59180",
+   "inqNum": "59243",
    "intrsThemaArray": "문화·여가",
    "jurMnofNm": "문화체육관광부",
    "jurOrgNm": "장애인체육과",
@@ -7839,7 +7839,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003173",
@@ -7852,8 +7852,8 @@
    "rprsCtadr": "1551-0078",
    "wlfareInfoOutlCn": "장애인 대상 스포츠 참여 기회를 제공하여 삶의 질 향상, 사회적 소외감을 해소하여 사회통합에 기여합니다.",
    "sprtCycNm": "월",
-   "srvPvsnNm": "실물바우처, 전자바우처(바우처)",
-   "lifeArray": "청소년, 청년, 아동, 중장년, 노년",
+   "srvPvsnNm": "전자바우처(바우처), 실물바우처",
+   "lifeArray": "청소년, 청년, 아동, 노년, 중장년",
    "trgterIndvdlArray": "저소득, 장애인",
    "intrsThemaArray": "문화·여가",
    "applmetList": [
@@ -7906,12 +7906,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003238": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "36487",
+   "inqNum": "36524",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "건강증진과",
@@ -7927,7 +7927,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003238",
@@ -8017,12 +8017,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006207": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3097",
+   "inqNum": "3111",
    "jurMnofNm": "과학기술정보통신부",
    "jurOrgNm": "디지털포용정책팀",
    "lifeArray": "청소년,청년,중장년,노년",
@@ -8037,7 +8037,7 @@
    "svcfrstRegTs": "20260309",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006207",
@@ -8103,12 +8103,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000047": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "65910",
+   "inqNum": "66001",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "질병관리청",
    "jurOrgNm": "만성질환예방과",
@@ -8123,7 +8123,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000047",
@@ -8189,12 +8189,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003247": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "187967",
+   "inqNum": "188149",
    "intrsThemaArray": "신체건강,생활지원",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "필수의료총괄과",
@@ -8210,7 +8210,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003247",
@@ -8226,7 +8226,7 @@
    "srvPvsnNm": "현금지급",
    "lifeArray": "청년, 중장년, 노년",
    "trgterIndvdlArray": "저소득",
-   "intrsThemaArray": "생활지원, 신체건강",
+   "intrsThemaArray": "신체건강, 생활지원",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -8272,12 +8272,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000038": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8857",
+   "inqNum": "8875",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "보훈문화정책과",
@@ -8293,7 +8293,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000038",
@@ -8307,7 +8307,7 @@
    "wlfareInfoOutlCn": "사망한 독립유공자 기일에 독립유공자의 수권유족에게 제수비를 지원합니다.",
    "sprtCycNm": "년",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "노년, 청년, 중장년",
+   "lifeArray": "노년, 중장년, 청년",
    "trgterIndvdlArray": "보훈대상자",
    "intrsThemaArray": "생활지원",
    "applmetList": [
@@ -8355,12 +8355,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001149": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "31755",
+   "inqNum": "31797",
    "intrsThemaArray": "일자리,서민금융",
    "jurMnofNm": "산림청",
    "jurOrgNm": "산림자원과",
@@ -8376,7 +8376,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001149",
@@ -8390,7 +8390,7 @@
    "wlfareInfoOutlCn": "청년 실업자나 장년층 퇴직자 등을 산림사업에 투입하여 일자리 창출에 기여합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
-   "lifeArray": "중장년, 노년, 청년",
+   "lifeArray": "노년, 중장년, 청년",
    "trgterIndvdlArray": "저소득, 한부모·조손, 장애인",
    "intrsThemaArray": "일자리, 서민금융",
    "applmetList": [
@@ -8568,12 +8568,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001086": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "59319",
+   "inqNum": "59374",
    "intrsThemaArray": "생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "요양보험제도과",
@@ -8588,7 +8588,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001086",
@@ -8670,12 +8670,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004655": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "32794",
+   "inqNum": "32835",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "장애인고용과",
@@ -8691,7 +8691,7 @@
    "svcfrstRegTs": "20211018",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004655",
@@ -8758,12 +8758,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003245": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "298868",
+   "inqNum": "299642",
    "intrsThemaArray": "생활지원,일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "국민취업지원기획팀",
@@ -8779,7 +8779,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003245",
@@ -8865,12 +8865,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004662": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "23459",
+   "inqNum": "23487",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "보상정책과",
@@ -8886,7 +8886,7 @@
    "svcfrstRegTs": "20220517",
    "trgterIndvdlArray": "보훈대상자,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004662",
@@ -8998,12 +8998,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000075": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7047",
+   "inqNum": "7059",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "중소벤처기업부",
    "jurOrgNm": "중소기업제도과",
@@ -9018,7 +9018,7 @@
    "srvPvsnNm": "시설입소",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000075",
@@ -9091,12 +9091,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000922": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5902",
+   "inqNum": "5917",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "중소벤처기업부",
    "jurOrgNm": "중소기업제도과",
@@ -9111,7 +9111,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000922",
@@ -9125,7 +9125,7 @@
    "wlfareInfoOutlCn": "여성기업의 판로 및 수출 지원을 통해 여성기업의 경쟁력 강화를 도모합니다.",
    "sprtCycNm": "1회성",
    "srvPvsnNm": "프로그램/서비스(서비스)",
-   "lifeArray": "중장년, 노년, 청년",
+   "lifeArray": "노년, 중장년, 청년",
    "intrsThemaArray": "일자리",
    "applmetList": [
     {
@@ -9184,12 +9184,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000975": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7938",
+   "inqNum": "7961",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "중소벤처기업부",
    "jurOrgNm": "중소기업제도과",
@@ -9204,7 +9204,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000975",
@@ -9265,12 +9265,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00004648": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "6538",
+   "inqNum": "6555",
    "intrsThemaArray": "신체건강,안전·위기,보호·돌봄",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "산재보상정책과",
@@ -9285,7 +9285,7 @@
    "srvPvsnNm": "시설입소",
    "svcfrstRegTs": "20210904"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00004648",
@@ -9353,12 +9353,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000055": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "316274",
+   "inqNum": "316560",
    "intrsThemaArray": "문화·여가",
    "jurMnofNm": "문화체육관광부",
    "jurOrgNm": "문화정책과",
@@ -9374,7 +9374,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000055",
@@ -9388,7 +9388,7 @@
    "wlfareInfoOutlCn": "기초생활수급자 및 차상위계층 대상 문화예술·국내 여행·체육 활동 지원을 통해 문화 향유 기회 확대로 문화격차 완화 및 소외계층의 삶의 질 향상을 도모합니다.",
    "sprtCycNm": "년",
    "srvPvsnNm": "전자바우처(바우처)",
-   "lifeArray": "청년, 중장년, 청소년, 노년, 아동",
+   "lifeArray": "중장년, 청년, 청소년, 노년, 아동",
    "trgterIndvdlArray": "장애인, 한부모·조손, 저소득",
    "intrsThemaArray": "문화·여가",
    "applmetList": [
@@ -9458,12 +9458,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003199": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "29651",
+   "inqNum": "29688",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "문화체육관광부",
    "jurOrgNm": "예술인권리보호과",
@@ -9479,7 +9479,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003199",
@@ -9553,12 +9553,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003251": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "18776",
+   "inqNum": "18809",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "산림청",
    "jurOrgNm": "산림환경보호과",
@@ -9574,7 +9574,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003251",
@@ -9589,7 +9589,7 @@
    "sprtCycNm": "월",
    "srvPvsnNm": "현금지급",
    "lifeArray": "노년, 중장년, 청년",
-   "trgterIndvdlArray": "저소득, 장애인",
+   "trgterIndvdlArray": "장애인, 저소득",
    "intrsThemaArray": "일자리",
    "applmetList": [
     {
@@ -10446,12 +10446,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001156": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "11005",
+   "inqNum": "11020",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "고령사회인력정책과",
@@ -10466,7 +10466,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001156",
@@ -10480,7 +10480,7 @@
    "wlfareInfoOutlCn": "재취업지원서비스 제도가 현장에 안착할 수 있도록 사업주에게 제도설계 컨설팅, 인사 담당자 교육 등의 서비스를 제공합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "기타",
-   "lifeArray": "노년, 중장년",
+   "lifeArray": "중장년, 노년",
    "intrsThemaArray": "일자리",
    "applmetList": [
     {
@@ -10532,12 +10532,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001152": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "10485",
+   "inqNum": "10517",
    "intrsThemaArray": "생활지원,안전·위기",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "자활정책과",
@@ -10552,7 +10552,7 @@
    "srvPvsnNm": "시설입소",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001152",
@@ -10566,7 +10566,7 @@
    "wlfareInfoOutlCn": "노숙인 등의 권익을 보호하고, 사회복귀 및 자립을 지원합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "시설입소",
-   "lifeArray": "노년, 중장년",
+   "lifeArray": "중장년, 노년",
    "intrsThemaArray": "생활지원, 안전·위기",
    "applmetList": [
     {
@@ -10619,12 +10619,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00000048": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "24445",
+   "inqNum": "24477",
    "intrsThemaArray": "생활지원,주거,서민금융",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "생활안정과",
@@ -10640,7 +10640,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00000048",
@@ -10656,7 +10656,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "lifeArray": "노년, 중장년, 청년",
    "trgterIndvdlArray": "보훈대상자",
-   "intrsThemaArray": "생활지원, 주거, 서민금융",
+   "intrsThemaArray": "주거, 생활지원, 서민금융",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -10721,12 +10721,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003272": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "12387",
+   "inqNum": "12407",
    "intrsThemaArray": "신체건강,정신건강,생활지원,일자리,교육",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "사회서비스자원과",
@@ -10741,7 +10741,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003272",
@@ -10756,7 +10756,7 @@
    "sprtCycNm": "1회성",
    "srvPvsnNm": "현금지급",
    "lifeArray": "중장년, 노년, 청년",
-   "intrsThemaArray": "신체건강, 생활지원, 정신건강, 교육, 일자리",
+   "intrsThemaArray": "생활지원, 정신건강, 신체건강, 교육, 일자리",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -10826,12 +10826,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001073": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8413",
+   "inqNum": "8431",
    "intrsThemaArray": "교육",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "제대군인일자리과",
@@ -10847,7 +10847,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001073",
@@ -10938,12 +10938,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003248": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "54756",
+   "inqNum": "54817",
    "intrsThemaArray": "생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "요양보험제도과",
@@ -10958,7 +10958,7 @@
    "srvPvsnNm": "현물지급",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003248",
@@ -11031,12 +11031,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003194": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "32138",
+   "inqNum": "32192",
    "intrsThemaArray": "생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "요양보험제도과",
@@ -11051,7 +11051,7 @@
    "srvPvsnNm": "시설입소",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003194",
@@ -11124,12 +11124,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001063": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "210448",
+   "inqNum": "210571",
    "intrsThemaArray": "주거,서민금융",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주택기금과",
@@ -11144,7 +11144,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001063",
@@ -11158,7 +11158,7 @@
    "wlfareInfoOutlCn": "월세부담이 큰 사회초년생 등의 주택월세자금 융자를 통해 주거안정을 지원합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "현금대여(융자)",
-   "lifeArray": "청년, 노년, 중장년",
+   "lifeArray": "청년, 중장년, 노년",
    "intrsThemaArray": "주거, 서민금융",
    "applmetList": [
     {
@@ -11217,12 +11217,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00003222": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "189711",
+   "inqNum": "189825",
    "intrsThemaArray": "주거,서민금융",
    "jurMnofNm": "국토교통부",
    "jurOrgNm": "주택기금과",
@@ -11238,7 +11238,7 @@
    "svcfrstRegTs": "20210903",
    "trgterIndvdlArray": "다문화·탈북민,다자녀,장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00003222",
@@ -11252,7 +11252,7 @@
    "wlfareInfoOutlCn": "무주택세대주의 주택전세자금 융자를 통해 주거안정을 지원합니다.",
    "sprtCycNm": "1회성",
    "srvPvsnNm": "현금대여(융자)",
-   "lifeArray": "청년, 중장년, 노년",
+   "lifeArray": "청년, 노년, 중장년",
    "trgterIndvdlArray": "저소득, 장애인, 다자녀, 다문화·탈북민, 한부모·조손",
    "intrsThemaArray": "서민금융, 주거",
    "applmetList": [
@@ -11319,12 +11319,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00001100": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7117",
+   "inqNum": "7131",
    "intrsThemaArray": "문화·여가",
    "jurMnofNm": "문화체육관광부",
    "jurOrgNm": "도서관정책기획단",
@@ -11339,7 +11339,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20210903"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00001100",
@@ -11353,7 +11353,7 @@
    "wlfareInfoOutlCn": "공공도서관에 큰글자책을 보급하여 노년층, 저시력자 등 독서 취약계층의 도서 접근성을 강화하고 장서개발을 확대합니다.",
    "sprtCycNm": "1회성",
    "srvPvsnNm": "기타",
-   "lifeArray": "중장년, 노년",
+   "lifeArray": "노년, 중장년",
    "intrsThemaArray": "문화·여가",
    "applmetList": [
     {
@@ -11402,12 +11402,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00005004": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "58366",
+   "inqNum": "58424",
    "intrsThemaArray": "정신건강",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인건강과",
@@ -11423,7 +11423,7 @@
    "svcfrstRegTs": "20230113",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00005004",
@@ -11517,12 +11517,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006282": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3518",
+   "inqNum": "3546",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "보훈의료재활과",
@@ -11538,7 +11538,7 @@
    "svcfrstRegTs": "20260521",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006282",
@@ -11600,12 +11600,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006265": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "6192",
+   "inqNum": "6224",
    "jurMnofNm": "산업통상부",
    "jurOrgNm": "석탄산업과",
    "lifeArray": "아동,청소년,청년,중장년,노년",
@@ -11620,7 +11620,7 @@
    "svcfrstRegTs": "20260506",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006265",
@@ -11634,7 +11634,7 @@
    "wlfareInfoOutlCn": "저소득층의 난방비 부담경감을 위해 인상에 대한 차액분을 쿠폰으로 지원합니다.",
    "sprtCycNm": "년",
    "srvPvsnNm": "프로그램/서비스(서비스)",
-   "lifeArray": "중장년, 노년, 청소년, 아동, 청년",
+   "lifeArray": "중장년, 노년, 아동, 청소년, 청년",
    "trgterIndvdlArray": "한부모·조손, 장애인, 저소득",
    "applmetList": [
     {
@@ -11701,12 +11701,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006315": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "4318",
+   "inqNum": "4352",
    "intrsThemaArray": "정신건강,생활지원,안전·위기,임신·출산,보육",
    "jurMnofNm": "성평등가족부",
    "jurOrgNm": "가족정책과",
@@ -11722,7 +11722,7 @@
    "svcfrstRegTs": "20260610",
    "trgterIndvdlArray": "다문화·탈북민,다자녀"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006315",
@@ -11736,9 +11736,9 @@
    "wlfareInfoOutlCn": "가족유형별, 특성별 생애주기 맞춤형 상담, 정보제공 등 수행, 종합적·전문적 가족정책 및 정보제공 상담으로 다양한 가족을 지원합니다.",
    "sprtCycNm": "수시",
    "srvPvsnNm": "기타",
-   "lifeArray": "영유아, 중장년, 임신 · 출산, 노년, 청소년, 아동, 청년",
+   "lifeArray": "영유아, 중장년, 노년, 임신 · 출산, 아동, 청소년, 청년",
    "trgterIndvdlArray": "다문화·탈북민, 다자녀",
-   "intrsThemaArray": "생활지원, 정신건강, 보육, 안전·위기, 임신·출산",
+   "intrsThemaArray": "생활지원, 정신건강, 안전·위기, 임신·출산, 보육",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -11790,12 +11790,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006248": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "68138",
+   "inqNum": "68234",
    "intrsThemaArray": "신체건강",
    "jurMnofNm": "농림축산식품부",
    "jurOrgNm": "식품외식산업과",
@@ -11810,7 +11810,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20260413"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006248",
@@ -11880,12 +11880,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006237": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "9752",
+   "inqNum": "9790",
    "intrsThemaArray": "안전·위기",
    "jurMnofNm": "행정안전부",
    "jurOrgNm": "복지자원연계팀",
@@ -11901,7 +11901,7 @@
    "svcfrstRegTs": "20260402",
    "trgterIndvdlArray": "장애인,저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006237",
@@ -11916,7 +11916,7 @@
    "sprtCycNm": "월",
    "srvPvsnNm": "현물지급",
    "lifeArray": "청년, 노년, 중장년",
-   "trgterIndvdlArray": "저소득, 장애인, 한부모·조손",
+   "trgterIndvdlArray": "장애인, 저소득, 한부모·조손",
    "intrsThemaArray": "안전·위기",
    "applmetList": [
     {
@@ -11948,12 +11948,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006319": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "9897",
+   "inqNum": "9944",
    "intrsThemaArray": "안전·위기,서민금융",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "퇴직연금복지과",
@@ -11968,7 +11968,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20260611"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006319",
@@ -12053,12 +12053,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006290": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "5367",
+   "inqNum": "5386",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
    "lifeArray": "청년,중장년,노년",
@@ -12072,7 +12072,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20260601"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006290",
@@ -12132,12 +12132,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006312": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3863",
+   "inqNum": "3890",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "성평등가족부",
    "jurOrgNm": "폭력예방교육과",
@@ -12152,7 +12152,7 @@
    "srvPvsnNm": "현금지급,기타",
    "svcfrstRegTs": "20260608"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006312",
@@ -12218,12 +12218,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006303": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7677",
+   "inqNum": "7707",
    "intrsThemaArray": "신체건강,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인건강과",
@@ -12239,7 +12239,7 @@
    "svcfrstRegTs": "20260605",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006303",
@@ -12318,12 +12318,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006296": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "8898",
+   "inqNum": "8929",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "국가보훈부",
    "jurOrgNm": "복지정책과",
@@ -12339,7 +12339,7 @@
    "svcfrstRegTs": "20260602",
    "trgterIndvdlArray": "보훈대상자"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006296",
@@ -12418,12 +12418,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006295": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "4084",
+   "inqNum": "4113",
    "intrsThemaArray": "서민금융,법률",
    "jurMnofNm": "법무부",
    "jurOrgNm": "법무과",
@@ -12438,7 +12438,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20260602"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006295",
@@ -12453,7 +12453,7 @@
    "sprtCycNm": "분기",
    "srvPvsnNm": "현금지급",
    "lifeArray": "중장년, 청년, 노년",
-   "intrsThemaArray": "서민금융, 법률",
+   "intrsThemaArray": "법률, 서민금융",
    "applmetList": [
     {
      "servSeCode": "070",
@@ -12500,12 +12500,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006241": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "18911",
+   "inqNum": "19006",
    "intrsThemaArray": "정신건강,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "정신건강정책과",
@@ -12521,7 +12521,7 @@
    "svcfrstRegTs": "20260409",
    "trgterIndvdlArray": "장애인"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006241",
@@ -12613,12 +12613,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006264": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "25998",
+   "inqNum": "26054",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "퇴직연금복지과",
@@ -12634,7 +12634,7 @@
    "svcfrstRegTs": "20260423",
    "trgterIndvdlArray": "다자녀,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006264",
@@ -12712,12 +12712,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006291": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "4547",
+   "inqNum": "4581",
    "intrsThemaArray": "신체건강,서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "노인건강과",
@@ -12733,7 +12733,7 @@
    "svcfrstRegTs": "20260601",
    "trgterIndvdlArray": "저소득,한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006291",
@@ -12805,12 +12805,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006227": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "20659",
+   "inqNum": "20785",
    "intrsThemaArray": "생활지원",
    "jurMnofNm": "과학기술정보통신부",
    "jurOrgNm": "통신경쟁정책과",
@@ -12826,7 +12826,7 @@
    "svcfrstRegTs": "20260316",
    "trgterIndvdlArray": "보훈대상자,장애인,저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006227",
@@ -12840,7 +12840,7 @@
    "wlfareInfoOutlCn": "사회적 취약계층을 대상으로 가계통신비 부담완화를 위해 통신요금을 감면합니다.",
    "sprtCycNm": "월",
    "srvPvsnNm": "감면",
-   "lifeArray": "중장년, 청년, 노년, 청소년, 아동",
+   "lifeArray": "중장년, 청년, 노년, 아동, 청소년",
    "trgterIndvdlArray": "보훈대상자, 장애인, 저소득",
    "intrsThemaArray": "생활지원",
    "applmetList": [
@@ -12921,12 +12921,12 @@
    "resultMessage": "SUCCESS"
   },
   "detailFor": "",
-  "detailAt": "2026-11-04"
+  "detailAt": "2026-12-04"
  },
  "WLF00006278": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "15034",
+   "inqNum": "15089",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -12942,7 +12942,7 @@
    "svcfrstRegTs": "20260506",
    "trgterIndvdlArray": "한부모·조손"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006278",
@@ -13009,7 +13009,7 @@
  "WLF00006277": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7051",
+   "inqNum": "7073",
    "intrsThemaArray": "교육,서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13024,7 +13024,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006277",
@@ -13090,7 +13090,7 @@
  "WLF00006276": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3852",
+   "inqNum": "3871",
    "intrsThemaArray": "교육,서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13105,7 +13105,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006276",
@@ -13171,7 +13171,7 @@
  "WLF00006275": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "11032",
+   "inqNum": "11061",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13186,7 +13186,7 @@
    "srvPvsnNm": "전자바우처(바우처)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006275",
@@ -13252,7 +13252,7 @@
  "WLF00006274": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "11372",
+   "inqNum": "11412",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13268,7 +13268,7 @@
    "svcfrstRegTs": "20260506",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006274",
@@ -13335,7 +13335,7 @@
  "WLF00006273": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "19248",
+   "inqNum": "19294",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13351,7 +13351,7 @@
    "svcfrstRegTs": "20260506",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006273",
@@ -13418,7 +13418,7 @@
  "WLF00006272": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "7534",
+   "inqNum": "7555",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13433,7 +13433,7 @@
    "srvPvsnNm": "전자바우처(바우처)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006272",
@@ -13499,7 +13499,7 @@
  "WLF00006271": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "6724",
+   "inqNum": "6750",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13514,7 +13514,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006271",
@@ -13586,7 +13586,7 @@
  "WLF00006267": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3662",
+   "inqNum": "3687",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
    "lifeArray": "청소년,청년,중장년,노년",
@@ -13600,7 +13600,7 @@
    "srvPvsnNm": "프로그램/서비스(서비스)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006267",
@@ -13677,7 +13677,7 @@
  "WLF00006269": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "14881",
+   "inqNum": "14913",
    "intrsThemaArray": "일자리",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13692,7 +13692,7 @@
    "srvPvsnNm": "현금대여(융자)",
    "svcfrstRegTs": "20260506"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006269",
@@ -13765,7 +13765,7 @@
  "WLF00006268": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "19832",
+   "inqNum": "19895",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "금융위원회",
    "jurOrgNm": "서민금융과",
@@ -13781,7 +13781,7 @@
    "svcfrstRegTs": "20260506",
    "trgterIndvdlArray": "저소득"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006268",
@@ -13855,7 +13855,7 @@
  "WLF00006263": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "13575",
+   "inqNum": "13605",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "국민연금정책과",
@@ -13870,7 +13870,7 @@
    "srvPvsnNm": "감면",
    "svcfrstRegTs": "20260423"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006263",
@@ -13936,7 +13936,7 @@
  "WLF00006258": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "20130",
+   "inqNum": "20222",
    "intrsThemaArray": "신체건강,생활지원,보호·돌봄",
    "jurMnofNm": "보건복지부",
    "jurOrgNm": "보험정책과",
@@ -13951,7 +13951,7 @@
    "srvPvsnNm": "기타",
    "svcfrstRegTs": "20260413"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006258",
@@ -14022,7 +14022,7 @@
  "WLF00006245": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "3371",
+   "inqNum": "3386",
    "intrsThemaArray": "생활지원,안전·위기",
    "jurMnofNm": "해양수산부",
    "jurOrgNm": "소득복지과",
@@ -14038,7 +14038,7 @@
    "svcfrstRegTs": "20260410",
    "trgterIndvdlArray": "다자녀"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006245",
@@ -14321,7 +14321,7 @@
  "WLF00006238": {
   "firstSeen": "2026-11-03",
   "item": {
-   "inqNum": "9107",
+   "inqNum": "9149",
    "intrsThemaArray": "서민금융",
    "jurMnofNm": "고용노동부",
    "jurOrgNm": "고령사회인력정책과",
@@ -14336,7 +14336,7 @@
    "srvPvsnNm": "현금지급",
    "svcfrstRegTs": "20260402"
   },
-  "lastSeen": "2026-12-03",
+  "lastSeen": "2026-12-04",
   "active": true,
   "detail": {
    "servId": "WLF00006238",
